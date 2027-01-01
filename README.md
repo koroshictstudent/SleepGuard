@@ -10,13 +10,21 @@ SleepGuard helps users maintain a consistent sleep schedule by automatically shu
 - Password-protected settings
 - Configurable startup grace period
 
+## Changes since 2.4.0
+
+- The watchdog checks the background worker and restarts it when necessary. A worker restart or another sign-in preserves the boot grace-period state.
+- Parents can enable three 15-minute extensions per calendar month. The sign-in screen shows how many remain.
+- Updated the parent panel, Persian typography and rounded controls. Buttons and text reflow on narrower windows. Password visibility and settings switches have readable labels.
+- On wider windows, tonight’s schedule shows warnings, shutdown and the end of the restriction, including changes for that night.
+
+
 ## 📥 Download
 
-**[Download SleepGuard v2.4 for Windows](https://github.com/koroshictstudent/SleepGuard/releases/download/v2.4.0/SleepGuard.exe)**
+**[Download SleepGuard v2.7.1](https://github.com/koroshictstudent/SleepGuard/releases/download/v2.7.1/SleepGuard-2.7.1-win-x64.zip)**
 
 [View all releases](https://github.com/koroshictstudent/SleepGuard/releases)
 
-Free to download and use.
+On Windows 11 x64, save your work, close the parent panel, extract the entire ZIP to a new folder, then run **Install.cmd** and approve the administrator prompt. Updating keeps existing settings in ProgramData. The Windows executable is unsigned. SleepGuard can shut down the computer on schedule.
 
 ## 🎬 Product Overview Videos
 
@@ -32,10 +40,11 @@ SleepGuard can automatically shut down your computer. Always save your work and 
 
 The Windows executable is currently distributed without a trusted publisher code-signing certificate.
 
-## Security
-[View the VirusTotal analysis](https://www.virustotal.com/gui/file/4a081b6f4943e9e7a9e389f4f52d2a0f5d195e4a5bfcd51cd24559a00201c1f9)
+## File verification
 
-Antivirus results are provided for transparency and do not guarantee that software is completely free of security risks.
+**SHA-256 for the v2.7.1 ZIP**
+
+`d1e3ab0f64f2b3998b5734fa3332c41fc1e41c8fde5f1ff3fdb53ba0f51a90a5`
 
 ## Developer
 **KoroshICTStudent**
